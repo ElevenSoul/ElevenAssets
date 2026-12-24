@@ -10,3 +10,4 @@ Eleven asks for a key the first time, then remembers it. This repo holds the fil
 
 - `Eleven.lua` — starts the loader, so the old link keeps working.
 - `towers/` — one 128 x 128 PNG per tower, fetched once while Eleven runs.
+- `ui1/` — the pictures of Eleven's own look: the moon, the night sky, buttons and the marks on the map.
